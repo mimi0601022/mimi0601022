@@ -1,16 +1,31 @@
-## Hi there 👋
+## Olá, sou a Miriam 👋
 
-<!--
-**mimi0601022/mimi0601022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedora full-stack com foco em backend. Licenciada em Engenharia Informática e a fazer o Mestrado em Informática na Universidade Politécnica de Portalegre
 
-Here are some ideas to get you started:
+Gosto de construir aplicações completas, da base de dados ao deploy, para resolver problemas do dia a dia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projetos
+
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [**Dja Konta?**](https://github.com/mimi0601022/dja_konta) | Inventário partilhado com scanner de códigos de barras que funciona sem rede | Flutter, Firebase, SQLite |
+| [**Nha Gastu**](https://nha-gastu-wheat.vercel.app/) | Gestão de despesas com IA: escreves "padaria 20 €" e a app trata do resto. 3.º lugar no Poliempreende 2026 | Spring Boot, React, MySQL |
+| [**Portfólio**](https://miriampina.vercel.app/) | O meu site pessoal, em português, inglês e crioulo cabo-verdiano | React, Vite |
+
+### Tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,mysql,firebase,supabase&theme=dark" alt="Backend" /><br>
+  <img src="https://skillicons.dev/icons?i=react,vite,js,html,css,flutter,dart&theme=dark" alt="Frontend e mobile" /><br>
+  <img src="https://skillicons.dev/icons?i=python,git,docker,linux,postman,vercel&theme=dark" alt="Dados e ferramentas" />
+</p>
+
+### Neste momento
+
+- 🎓 Mestrado em Informática na ESTGD
+- 🛠️ A construir a versão 2 do Nha Gastu
+- 🌍 A preparar a tese de mestrado
+
+### Contacto
+
+[Portfólio](https://miriampina.vercel.app/) · [LinkedIn](https://linkedin.com/in/miriiampina) · [Email](mailto:miriamjo.gpina@gmail.com)
